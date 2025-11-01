@@ -1,0 +1,105 @@
+* {
+    margin: 0px;
+    padding: 0%;
+}
+
+body {
+    background: #3a3636;
+    height: 100vh;
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/*h1 {
+    color: rgb(183, 52, 52);
+    text-align: center;
+    padding: 0px;
+}*/
+h1 {
+    color: rgb(230, 240, 241);
+    text-align: center;
+    padding: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 3rem;
+}
+
+.inputBox {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+div {
+    width: 1200px;
+    margin: auto;
+   text-align: center;
+
+}
+
+button {
+    width: 50px;
+    height: 40px;
+    border-radius: 20px;
+    background: #e5e3e6;
+    color: rgb(16, 40, 40);
+    font-size: 17px;
+    border: none;
+    margin-top: 10px;
+    text-align: center;
+}
+
+input {
+    margin: 0%;
+    padding: 20px;
+}
+
+text {
+    font-size: medium;
+    color: black;
+}
+#inputBox {
+    width: 200px;
+    height: 20px;
+    border-radius: 30px;
+    font-size: 25px;
+    text-align: left;
+}
+
+button:hover {
+    background: #090404;
+    color: #f08c0a;
+}
+
+
+
+
+button:active {
+    transform: scale(0.9);
+
+}
+
+button:focus {
+    outline: none;
+}
+
+button {
+    width: 50px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 17px;
+    border: none;
+    margin-top: 10px;
+}
+
+.equals {
+    background-color: #0bd41f;
+    color: rgb(20, 17, 17);
+}
+content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
